@@ -7,22 +7,25 @@
 - **Date completed:** 2026-12-04
 
 ## 1. Custom VPC
-![ha-vpc subnet and route table](images/01-ha-vpc-subnet.png)
+<img src="images/01-ha-vpc-subnet.png" alt="ha-vpc subnet and route table" width="800">
 
 ## 2. Data Volume on the Primary
-![site-data mounted by UUID on web-primary](images/02-primary-volume-mounted.png)
+<img src="images/02-primary-volume-mounted.png" alt="site-data mounted by UUID on web-primary" width="800">
 
 ## 3. Elastic IP on the Primary
-![site-eip on web-primary](images/03-eip-on-primary.png)
-![Notices served by web-primary](images/04-notices-from-primary.png)
+<img src="images/03-eip-on-primary.png" alt="site-eip on web-primary" width="800">
+
+<img src="images/04-notices-from-primary.png" alt="Notices served by web-primary" width="800">
 
 ## 4. Failover
-![Primary stopped, volume on web-standby](images/05-volume-moved.png)
-![site-eip on web-standby](images/06-eip-on-standby.png)
-![Same notices served by web-standby](images/07-notices-from-standby.png)
+<img src="images/05-volume-moved.png" alt="Primary stopped, volume on web-standby" width="800">
+
+<img src="images/06-eip-on-standby.png" alt="site-eip on web-standby" width="800">
+
+<img src="images/07-notices-from-standby.png" alt="Same notices served by web-standby" width="800">
 
 ## 5. Reboot Test
-![Volume mounted after reboot](images/08-standby-after-reboot.png)
+<img src="images/08-standby-after-reboot.png" alt="Volume mounted after reboot" width="800">
 
 ## 6. README Question
 **Why us-east-1a, and what if the whole Availability Zone were lost (1–3 sentences):**
